@@ -100,6 +100,24 @@ who is passionate about technology and software development.
   />
 </picture>
 
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/ShweYeeWin211/ShweYeeWin211/output/github-contribution-grid-snake-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/ShweYeeWin211/ShweYeeWin211/output/github-contribution-grid-snake.svg"
+      alt="Contribution Snake Animation"
+      width="100%"
+    />
+  </picture>
+</p>
+
 ## 📈 My Developer Journey
 
 I believe that every small project, every line of code,
