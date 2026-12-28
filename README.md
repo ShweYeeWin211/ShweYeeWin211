@@ -1,11 +1,14 @@
 
+
 <h1 align="center">Hi, I'm Shwe Yee Win 👋</h1>
 
 <h3 align="center">Aspiring Full-Stack Developer | Computer Science Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=8B5CF6&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Learning+and+Building+Every+Day;Turning+Ideas+into+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Full-Stack+Developer;Learning+%26+Building+Every+Day;Turning+Ideas+into+Projects" alt="Typing SVG" />
 </p>
+
+
 
 ---
 
@@ -13,6 +16,34 @@
 
 Hello! I'm **Shwe Yee Win**, a Computer Science student
 who is passionate about technology and software development.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=ShweYeeWin211&show_icons=true&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ShweYeeWin211&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Most Used Languages"
+  />
+</p>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=ShweYeeWin211&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
 
 - 🌱 Currently learning Python,React, JavaScript, Java and SQL.
 - 💻 Interested in Frontend and Full-Stack Development.
