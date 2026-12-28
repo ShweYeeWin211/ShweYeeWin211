@@ -82,7 +82,7 @@ who is passionate about technology and software development.
 
 ---
 
-## 🐍 Contribution Snake
+
 
 <!-- <picture>
   <source
